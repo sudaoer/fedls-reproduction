@@ -67,9 +67,9 @@ $$
 论文第 III-B 节规定参加训练就要下载。用 $J_t^n$ 表示下载事件，则 $I_t^n\le J_t^n$，因而 $q_t^n\le\beta_t^n$。对每个客户端和时隙只抽一个均匀随机数 $U_t^n$，即可满足这两个边缘概率和包含关系。
 
 $$
-I_t^n=\mathbf 1\{U_t^n<q_t^n\},
+I_t^n=\mathbf{1}_{U_t^n < q_t^n},
 \qquad
-J_t^n=\mathbf 1\{U_t^n<\beta_t^n\},
+J_t^n=\mathbf{1}_{U_t^n < \beta_t^n},
 \qquad
 U_t^n\sim\mathrm U[0,1).
 $$
