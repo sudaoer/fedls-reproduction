@@ -1,0 +1,9 @@
+.pixi/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+pyrightconfig.local.json
+/data/
+/results/
+/checkpoints/
